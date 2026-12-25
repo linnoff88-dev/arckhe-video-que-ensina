@@ -1,6 +1,6 @@
 # Vídeo que Ensina
 
-[![Vídeo que Ensina: sua pergunta vira aula animada](guia/assets/banner.jpg)](https://inematds.github.io/video-que-ensina/guia/)
+[![Vídeo que Ensina: sua pergunta vira aula animada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-que-ensina/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@ O Vídeo que Ensina transforma uma pergunta numa aula em vídeo, com maquete 3D,
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/video-que-ensina/guia/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md) · O estilo em números: [estilo.md](estilo.md)
+Guia completo: **https://linnoff88-dev.github.io/arckhe-video-que-ensina/guia/** · Construir do zero: [PLAYBOOK.md](PLAYBOOK.md) · O estilo em números: [estilo.md](estilo.md)
 
 ## Peça para a sua IA
 
 O pedido completo está em **[PROMPT.md](PROMPT.md)**. A versão curta:
 
 ```
-Leia o repositório https://github.com/inematds/video-que-ensina (README.md, CLAUDE.md, estilo.md e aulas/gps.json).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-video-que-ensina (README.md, CLAUDE.md, estilo.md e aulas/gps.json).
 Quero uma aula em vídeo que responda a esta pergunta: ESCREVA A SUA PERGUNTA AQUI.
 Uma etapa por vez, esperando o meu sim: fatos com fonte, fala, folha de cenas, minha gravação, vídeo.
 Não instale nada antes do meu sim.
@@ -56,7 +56,7 @@ Este kit serve para você transformar uma explicação em aula animada, com a su
 **Testado em:** Linux (Ubuntu, ARM64), Node 24, Python 3.12 e FFmpeg 6.1, em 24/12/2026. Windows e macOS não foram testados.
 
 ```bash
-git clone https://github.com/inematds/video-que-ensina && cd video-que-ensina
+git clone https://github.com/linnoff88-dev/arckhe-video-que-ensina && cd video-que-ensina
 npm install
 npx playwright install chromium
 npm test

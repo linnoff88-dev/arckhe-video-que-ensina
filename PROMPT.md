@@ -3,7 +3,7 @@
 Cole no Claude Code ou no Codex, com a sua pergunta no lugar marcado.
 
 ```
-Leia o repositório https://github.com/inematds/video-que-ensina (o README, o CLAUDE.md, o estilo.md e a aula aulas/gps.json).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-video-que-ensina (o README, o CLAUDE.md, o estilo.md e a aula aulas/gps.json).
 Quero uma aula em vídeo que responda a esta pergunta: ESCREVA A SUA PERGUNTA AQUI.
 Quem vai assistir: ESCREVA QUEM É.
 

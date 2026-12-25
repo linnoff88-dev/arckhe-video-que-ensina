@@ -1,6 +1,6 @@
 # Vídeo que Ensina
 
-[![Vídeo que Ensina: your question becomes an animated lesson](guia/assets/banner-en.jpg)](https://inematds.github.io/video-que-ensina/guia/en/)
+[![Vídeo que Ensina: your question becomes an animated lesson](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-que-ensina/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@ Vídeo que Ensina turns a question into a video lesson, with a 3D model, numbere
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/video-que-ensina/guia/en/** · Build from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md) · The style in numbers: [estilo.md](estilo.md)
+Full guide: **https://linnoff88-dev.github.io/arckhe-video-que-ensina/guia/en/** · Build from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md) · The style in numbers: [estilo.md](estilo.md)
 
 ## Ask your AI
 
 The full request is in **[PROMPT.en.md](PROMPT.en.md)**. The short version:
 
 ```
-Read the repository https://github.com/inematds/video-que-ensina (README.en.md, CLAUDE.md, estilo.md and aulas/gps.json).
+Read the repository https://github.com/linnoff88-dev/arckhe-video-que-ensina (README.en.md, CLAUDE.md, estilo.md and aulas/gps.json).
 I want a video lesson that answers this question: WRITE YOUR QUESTION HERE.
 One step at a time, waiting for my yes: facts with sources, script, scene sheet, my recording, video.
 Don't install anything before my yes.
@@ -56,7 +56,7 @@ This kit helps you turn an explanation into an animated lesson, with your own vo
 **Tested on:** Linux (Ubuntu, ARM64), Node 24, Python 3.12 and FFmpeg 6.1, on December 24, 2026. Windows and macOS have not been tested.
 
 ```bash
-git clone https://github.com/inematds/video-que-ensina && cd video-que-ensina
+git clone https://github.com/linnoff88-dev/arckhe-video-que-ensina && cd video-que-ensina
 npm install
 npx playwright install chromium
 npm test

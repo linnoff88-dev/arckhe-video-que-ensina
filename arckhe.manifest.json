@@ -1,0 +1,43 @@
+{
+ "schema": "arckhe/v1",
+ "repo": "arckhe-video-que-ensina",
+ "nucleo": "N5",
+ "pilar": "",
+ "camada": "video",
+ "ponto_entrada": "",
+ "entry_point_curatorado": false,
+ "capacidades": [
+  "kit",
+  "curso",
+  "guia-trilingue"
+ ],
+ "dependencias": [],
+ "irmaos_recomendados": [
+  "arckhe-claude-estudio-video",
+  "arckhe-explicavideos",
+  "arckhe-r7exp"
+ ],
+ "evidencias": {
+  "capa": true,
+  "favicon": true,
+  "index_raiz": true,
+  "guia_bytes": 56027,
+  "rota_conteudo": "guia/en/index.html",
+  "guia_en": true,
+  "guia_es": true,
+  "testes": false,
+  "codigo": true,
+  "readme_generico": false
+ },
+ "rubrica": {
+  "conteudo": 20,
+  "descoberta": 20,
+  "executabilidade": 14,
+  "navegacao": 20,
+  "conectividade": 0,
+  "total": 74
+ },
+ "origem": "reconciliado-2026-12-25",
+ "fonte_unica": "NUCLEOS.md + _49_nucleos_map.json",
+ "nucleo_titulo": "Explicavideos — vídeos explicativos com avatar e voz"
+}
